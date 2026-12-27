@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>THE TWO BROTHERS - Vayu Nagar</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="hero">
+        <h1>THE TWO BROTHERS</h1>
+        <p class="tagline">Vayu Nagar's two brothers: Vyomesh protects Dharma, Viraat Kaal embraces darkness. One promise, one war.</p>
+        
+        <div class="cards">
+            <div class="card vyomesh">
+                <h2>⚡ VYOMESH</h2>
+                <p>One is Dharma...</p>
+                <button onclick="showPower('vyomesh')">Power Dekho</button>
+            </div>
+            <div class="card viraat">
+                <h2>🔥 VIRAAT KAAL</h2>
+                <p>Other is Adharma...</p>
+                <button onclick="showPower('viraat')">Power Dekho</button>
+            </div>
+        </div>
+
+        <h3 id="power-text">Kisi ek bhai pe click karo 👆</h3>
+
+        <input type="text" id="fanName" placeholder="Apna naam likho">
+        <button onclick="joinArmy()">Join Vayu Nagar Army</button>
+        <p id="join-msg"></p>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
